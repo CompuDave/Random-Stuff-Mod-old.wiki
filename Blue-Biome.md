@@ -10,7 +10,7 @@ This biome features mostly Blue Trees, but contains some, although at a much les
 
 Berry Bushes also spawn in the biome.
 
-# Blue Hills Varient
+## Blue Hills Varient
 The blue hills varient of the blue biome is similar, except it generates hills instead of being mostly flat.
 
 ![](https://i.imgur.com/Xwncrq3.png)
