@@ -60,4 +60,8 @@
 
 -Removed BlueBell seeds crafting recipe - BlueBell can only be obtained from Blue Leaves decaying
 
--(Possibly Other Changes may be made before release)
+-Added Cedar Tree
+
+-Added Cedar Forest Biome
+
+-Added Cedar Forest Hills Biome
