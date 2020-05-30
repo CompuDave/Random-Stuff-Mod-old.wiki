@@ -6,4 +6,4 @@ Orange Logs are found with [Orange Trees](https://github.com/David5886/Random-St
 # Planks
 Planks are crafted by a single log.
 
-![](https://imgur.com/EioYckO)
+![](https://i.imgur.com/EioYckO.png)
