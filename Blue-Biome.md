@@ -3,5 +3,5 @@ The Blue Biome is a biome that has a predominantly blue color. The grass color i
 # Blue Hills Varient
 The blue hills varient of the blue biome is similar, except it generates hills instead of being mostly flat.
 
-![](https://imgur.com/Xwncrq3)
+![](https://i.imgur.com/Xwncrq3.png)
 Here is a blue hills biome, on the left, next to a regular blue biome, on the right.
