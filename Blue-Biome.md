@@ -5,3 +5,7 @@ The blue hills varient of the blue biome is similar, except it generates hills i
 
 ![](https://i.imgur.com/Xwncrq3.png)
 Here is a blue hills biome, on the left, next to a regular blue biome, on the right.
+NOTE: This is an image taken during development. Shade of grass is lighter in the final release.
+
+Below is the biome next to a spruce forest with it's final colorings.
+![](https://i.imgur.com/6fMKNj1.png)
