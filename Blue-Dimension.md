@@ -1,6 +1,6 @@
 # Blue Dimension
 
-The Blue Dimension is currently only used for debugging and testing of world gen properties. 
+The Blue Dimension is currently only used for debugging and testing of world gen properties during mod development.
 
 ## Access
 The only way to get to the Blue Dimension is to enter the command:
