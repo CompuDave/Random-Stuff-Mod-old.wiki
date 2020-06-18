@@ -1,4 +1,4 @@
-The Blue Biome is a biome that has a predominantly blue color. The grass color is a light blue while foliage color is a darker shade of blue. The biome is a forest biome composing of mostly [Blue Trees](https://github.com/David5886/Random-Stuff-Mod/wiki/Blue-Tree). Spruce, and Oak trees can be found in the biome, however, they are sporadic. 
+Orange Biome is the first biome to be added to this mod. While it is called the orange biome, foliage is a dark red color. Orange Trees do spawn in this biome.
 
 ## Mob Spawning
 In version v0.1b, no monsters spawned in this biome. 
